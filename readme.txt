@@ -1,5 +1,5 @@
 === Smart FAQ Schema ===
-Contributors: yourname
+Contributors: syedmaasif
 Tags: faq, schema, rich results, accordion, seo
 Requires at least: 5.6
 Tested up to: 6.9
